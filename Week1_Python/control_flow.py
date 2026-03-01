@@ -30,11 +30,11 @@ for skills in skill_to_learn :
         print("complete python in advanced level as soon as possible")
 
 hours_today = int(input("enter a number : "))
-if hours_today>=10:
-    print("dont lie")
+if hours_today<=2:
+    print("go suck your own ass")
 elif hours_today<=5:
     print("great going! keep it up")
-elif hours_today<=2:
-    print("go suck your own ass")
+elif hours_today>=10:
+    print("dont lie")
 else :
     print("nothing can suppress you")
